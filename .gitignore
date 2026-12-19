@@ -1,0 +1,21 @@
+# Allow only release files. Keep inputs, credentials and run outputs local.
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/run.py
+!/traceweave/
+!/traceweave/__init__.py
+!/traceweave/inputs.py
+!/traceweave/client.py
+!/traceweave/environment.py
+!/traceweave/agent.py
+!/traceweave/repair.py
+!/traceweave/search.py
+!/traceweave/runner.py
+!/traceweave/cgpe.py
+!/traceweave/vsr.py
+!/traceweave/vtp.py
+!/tests/
+!/tests/test_core.py
+!/tests/test_flow.py
