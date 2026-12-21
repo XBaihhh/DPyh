@@ -3,10 +3,10 @@
 import unittest
 from uuid import uuid4
 
-from traceweave.agent import Agent
-from traceweave.environment import Replay, grade
-from traceweave.inputs import MODULES, STAGES
-from traceweave.search import evolve
+from siftweave.agent import Agent
+from siftweave.environment import Replay, grade
+from siftweave.inputs import MODULES, STAGES
+from siftweave.search import evolve
 
 
 def symbol():

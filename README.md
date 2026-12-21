@@ -1,14 +1,14 @@
-# TraceWeave
+# SiftWeave
 
-TraceWeave evolves the instructions of a modular tool-using agent. It diagnoses individual decisions, verifies proposed repairs by replaying a trajectory, and combines policies that solve different tasks. The selected policy can be evaluated independently.
+SiftWeave evolves the instructions of a modular tool-using agent. It diagnoses individual decisions, verifies proposed repairs by replaying a trajectory, and combines policies that solve different tasks. The selected policy can be evaluated independently.
 
 | Component | Implementation | Role |
 | --- | --- | --- |
-| Agent | [agent.py](traceweave/agent.py) | Plan, select a tool, construct arguments and synthesize an answer |
-| Verified step repair (VSR) | [vsr.py](traceweave/vsr.py) · [repair.py](traceweave/repair.py) | Rank suspect decisions, replay competing actions and edit one module |
-| Complementary policy search (CGPE) | [cgpe.py](traceweave/cgpe.py) · [search.py](traceweave/search.py) | Maintain a population and combine compatible edits |
-| Progress scoring (VTP) | [vtp.py](traceweave/vtp.py) · [environment.py](traceweave/environment.py) | Align observed calls with goals and supply the reward for search and selection |
-| Execution | [runner.py](traceweave/runner.py) · [client.py](traceweave/client.py) · [inputs.py](traceweave/inputs.py) | Validate private inputs, call the model, record progress and evaluate the selected policy |
+| Agent | [agent.py](siftweave/agent.py) | Plan, select a tool, construct arguments and synthesize an answer |
+| Verified step repair (VSR) | [vsr.py](siftweave/vsr.py) · [repair.py](siftweave/repair.py) | Rank suspect decisions, replay competing actions and edit one module |
+| Complementary policy search (CGPE) | [cgpe.py](siftweave/cgpe.py) · [search.py](siftweave/search.py) | Maintain a population and combine compatible edits |
+| Progress scoring (VTP) | [vtp.py](siftweave/vtp.py) · [environment.py](siftweave/environment.py) | Align observed calls with goals and supply the reward for search and selection |
+| Execution | [runner.py](siftweave/runner.py) · [client.py](siftweave/client.py) · [inputs.py](siftweave/inputs.py) | Validate private inputs, call the model, record progress and evaluate the selected policy |
 
 ## Getting started
 
@@ -19,7 +19,7 @@ python run.py --help
 python -m unittest discover -s tests -v
 ```
 
-The tests use in-memory doubles and need no endpoint. For a run, prepare your own task files, scoring protocol, settings and instructions using the contracts below. Provide a Chat Completions endpoint. If it requires bearer authentication, set `TRACEWEAVE_API_KEY` in your process environment. Use a trusted endpoint since the model receives instructions, task context and observed tool results.
+The tests use in-memory doubles and need no endpoint. For a run, prepare your own task files, scoring protocol, settings and instructions using the contracts below. Provide a Chat Completions endpoint. If it requires bearer authentication, set `SIFTWEAVE_API_KEY` in your process environment. Use a trusted endpoint since the model receives instructions, task context and observed tool results.
 
 The paths below are placeholders. Keep your inputs and output directories outside the checkout. Use a fresh directory for each execution.
 
@@ -49,7 +49,7 @@ Use only the shared settings below for this command. It skips search. Model samp
 
 ## Input contracts
 
-Use UTF-8 JSON objects with unique keys and finite numbers. The authoritative validation code is in [inputs.py](traceweave/inputs.py). All listed fields are required for their mode.
+Use UTF-8 JSON objects with unique keys and finite numbers. The authoritative validation code is in [inputs.py](siftweave/inputs.py). All listed fields are required for their mode.
 
 ### Settings
 

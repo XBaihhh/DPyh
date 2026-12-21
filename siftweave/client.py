@@ -37,7 +37,7 @@ class Client:
         ]
         body = dict(cfg["options"], model=cfg["model"], messages=messages, stream=False)
         headers = {"Content-Type": "application/json"}
-        key = os.environ.get("TRACEWEAVE_API_KEY")
+        key = os.environ.get("SIFTWEAVE_API_KEY")
         if key:
             headers["Authorization"] = "Bearer " + key
         request = Request(cfg["endpoint"], json.dumps(body).encode(), headers)

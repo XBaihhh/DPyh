@@ -1,4 +1,4 @@
-"""TraceWeave | CGPE. Preserve complementary policies and recombine their edits."""
+"""SiftWeave | CGPE. Preserve complementary policies and recombine their edits."""
 
 from dataclasses import dataclass
 from itertools import combinations

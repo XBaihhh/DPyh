@@ -1,6 +1,6 @@
-"""Command-line entry point for TraceWeave."""
+"""Command-line entry point for SiftWeave."""
 
-from traceweave.runner import main
+from siftweave.runner import main
 
 if __name__ == "__main__":
     main()

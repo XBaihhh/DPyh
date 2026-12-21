@@ -3,8 +3,8 @@
 import random
 import unittest
 
-from traceweave import cgpe, vsr, vtp
-from traceweave.inputs import decode
+from siftweave import cgpe, vsr, vtp
+from siftweave.inputs import decode
 
 
 class CoreTests(unittest.TestCase):

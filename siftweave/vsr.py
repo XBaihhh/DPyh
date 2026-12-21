@@ -1,4 +1,4 @@
-"""TraceWeave | VSR. Rank suspect decisions and verify isolated repairs."""
+"""SiftWeave | VSR. Rank suspect decisions and verify isolated repairs."""
 
 from collections import Counter
 from copy import deepcopy

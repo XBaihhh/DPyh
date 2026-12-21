@@ -1,4 +1,4 @@
-"""TraceWeave | VTP. Match ordered calls and score verified progress."""
+"""SiftWeave | VTP. Match ordered calls and score verified progress."""
 
 import json
 
